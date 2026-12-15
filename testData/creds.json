@@ -1,0 +1,10 @@
+{
+    "positivecreds": {
+        "username": "4846843812",
+        "password": "Testing@123"
+    },
+    "negativecreds": {
+        "username": "invaliduser",
+        "password": "invalidpass"
+    }       
+}

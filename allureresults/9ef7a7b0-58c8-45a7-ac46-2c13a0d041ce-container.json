@@ -1,0 +1,1 @@
+{"uuid": "0fcacca0-fa6e-4e8d-b658-e4aeb5a353b4", "children": ["3632bf86-2e09-49eb-8a90-5c799b468249"], "befores": [{"name": "navigateToAmazon", "status": "passed", "start": 1797305242465, "stop": 1797305242750}], "afters": [{"name": "navigateToAmazon::<lambda>", "start": 1797305243765}], "start": 1797305242465, "stop": 1797305243765}
